@@ -1,0 +1,75 @@
+
+QUERY 1
+ TotalEmployees  EmployeesLeft  ActiveEmployees  AttritionRate
+           1500            241             1259          16.07
+
+
+QUERY 2
+Department  TotalEmployees  EmployeesLeft  AttritionRate
+        Hr             216             48          22.22
+   Finance             231             41          17.75
+Operations             214             36          16.82
+ Marketing             217             35          16.13
+     Sales             202             30          14.85
+  Research             210             27          12.86
+        It             210             24          11.43
+
+
+QUERY 3
+   JobRole  TotalEmployees  EmployeesLeft
+ Developer             250             45
+Consultant             258             45
+Specialist             252             44
+   Manager             237             40
+   Analyst             241             34
+ Executive             262             33
+
+
+QUERY 4
+SalaryCategory  TotalEmployees  EmployeesLeft
+   High Salary             815            125
+ Medium Salary             441             71
+    Low Salary             244             45
+
+
+QUERY 5
+OverTime  TotalEmployees  EmployeesLeft  AttritionRate
+      No            1060            170          16.04
+     Yes             440             71          16.14
+
+
+QUERY 6
+ JobSatisfaction  TotalEmployees  EmployeesLeft
+               1             371             59
+               2             367             50
+               3             362             65
+               4             400             67
+
+
+QUERY 7
+ WorkLifeBalance  TotalEmployees  EmployeesLeft
+               1             372             58
+               2             377             59
+               3             359             63
+               4             392             61
+
+
+QUERY 8
+ExperienceCategory  TotalEmployees  EmployeesLeft
+         10+ Years             997            165
+         5-9 Years             246             40
+         2-4 Years             157             18
+         0-1 Years             100             18
+
+
+QUERY 9
+Attrition  Employees  AverageMonthlyIncome
+       No       1259              84676.77
+      Yes        241              81709.63
+
+
+QUERY 10
+AbsenceCategory  TotalEmployees  EmployeesLeft
+   High Absence             751            122
+    Low Absence             231             38
+ Medium Absence             518             81

@@ -1,0 +1,4 @@
+AbsenceCategory,TotalEmployees,EmployeesLeft,AttritionRate
+Low Absence,231,38,16.45
+High Absence,751,122,16.25
+Medium Absence,518,81,15.64

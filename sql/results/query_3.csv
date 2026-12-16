@@ -1,0 +1,4 @@
+SalaryCategory,TotalEmployees,EmployeesLeft,AttritionRate
+Low Salary,368,64,17.39
+High Salary,573,97,16.93
+Medium Salary,559,80,14.31

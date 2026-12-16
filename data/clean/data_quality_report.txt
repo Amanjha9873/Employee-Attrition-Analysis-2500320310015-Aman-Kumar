@@ -1,0 +1,27 @@
+
+========== EMPLOYEE CLEANING ==========
+Original records: 1520
+Clean employee records: 1500
+
+========== PERFORMANCE CLEANING ==========
+Clean performance records: 1500
+
+========== ATTENDANCE CLEANING ==========
+Clean attendance records: 1500
+
+========== FINAL DATA QUALITY REPORT ==========
+
+Employees
+Records: 1500
+Missing values: 0
+Duplicate rows: 0
+
+Performance
+Records: 1500
+Missing values: 0
+Duplicate rows: 0
+
+Attendance
+Records: 1500
+Missing values: 0
+Duplicate rows: 0
