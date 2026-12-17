@@ -122,4 +122,173 @@ Python is used for data cleaning, preprocessing, exploratory analysis, and visua
 ### Key Operations
 
 - Dataset loading and inspection.
--
+- Missing-value analysis.
+- Duplicate detection.
+- Data type validation.
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Statistical calculations.
+- Data visualization.
+
+### Libraries Used
+
+```python
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+```
+
+## 🗄️ 7. SQL Business Analysis
+
+SQL is used to investigate employee attrition and answer important business questions.
+
+### Analysis Areas
+
+1. Overall employee attrition.
+2. Department-wise attrition.
+3. Job role analysis.
+4. Gender-wise workforce analysis.
+5. Monthly income analysis.
+6. Employee experience analysis.
+7. Overtime and attendance analysis.
+8. Workforce retention patterns.
+
+Detailed SQL query documentation is available in the `reports` directory.
+
+## 📈 8. Power BI Dashboard
+
+A three-page interactive Power BI dashboard has been developed to present employee attrition insights.
+
+### Dashboard Features
+
+- KPI cards.
+- Interactive slicers.
+- DAX measures.
+- Department-wise analysis.
+- Workforce distribution.
+- Employee attrition analysis.
+- Income and experience analysis.
+- Attendance and overtime insights.
+
+### Page 1 — Executive Overview
+
+Provides a high-level overview of employee attrition, workforce distribution, and important business KPIs.
+
+**Dashboard Screenshot:**
+
+[ADD PAGE 1 SCREENSHOT HERE]
+
+### Page 2 — Workforce Analysis
+
+Focuses on employee demographics, departments, job roles, and workforce distribution.
+
+**Dashboard Screenshot:**
+
+[ADD PAGE 2 SCREENSHOT HERE]
+
+### Page 3 — Attrition Insights
+
+Analyzes factors associated with employee turnover, including income, experience, overtime, and attendance.
+
+**Dashboard Screenshot:**
+
+[ADD PAGE 3 SCREENSHOT HERE]
+
+## 🌐 9. Streamlit Web Application
+
+An interactive Streamlit application has been developed to explore employee attrition information.
+
+### Application Features
+
+- Interactive business overview.
+- Employee attrition KPIs.
+- Data visualization.
+- Business insights.
+- Interactive filtering.
+- Workforce analytics.
+
+## 💡 10. Key Business Questions
+
+This project aims to answer:
+
+1. What is the overall employee attrition pattern?
+2. Which departments experience higher attrition?
+3. How does monthly income relate to employee turnover?
+4. Does overtime have an association with attrition?
+5. How does employee experience relate to retention?
+6. Which job roles show comparatively higher attrition?
+7. What workforce patterns can help organizations improve employee retention?
+
+## 📊 11. Business Value
+
+The analysis can help organizations:
+
+- Understand employee turnover patterns.
+- Identify workforce retention challenges.
+- Evaluate department-level trends.
+- Understand employee attendance patterns.
+- Support HR decision-making.
+- Develop data-driven employee retention strategies.
+
+## ⚙️ 12. Installation and Execution
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/Amanjha9873/Employee-Attrition-Analysis-2500320310015-Aman-Kumar.git
+```
+
+### Step 2: Navigate to Project
+
+```bash
+cd Employee-Attrition-Analysis-2500320310015-Aman-Kumar
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install pandas numpy matplotlib seaborn jupyter streamlit openpyxl plotly
+```
+
+### Step 4: Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+### Step 5: Launch Streamlit Application
+
+```bash
+streamlit run app/app.py
+```
+
+*Adjust the application path if your Streamlit entry-point file is located elsewhere.*
+
+## 👨‍💻 13. About the Author
+
+<div align="center">
+
+### AMAN KUMAR
+
+**B.Tech — Electronics and Communication Engineering**
+
+ABES Engineering College
+
+Interested in Data Analytics, Business Intelligence, Python, SQL, and Data Visualization.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Amanjha9873-black?logo=github)](https://github.com/Amanjha9873)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ THANK YOU FOR VISITING!
+
+If you find this project interesting, consider giving the repository a star.
+
+**Built with curiosity, analytics, and continuous learning.**
+
+</div>
