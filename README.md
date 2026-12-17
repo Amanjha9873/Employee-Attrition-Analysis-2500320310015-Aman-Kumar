@@ -177,7 +177,7 @@ Provides a high-level overview of employee attrition, workforce distribution, an
 
 **Dashboard Screenshot:**
 
-[ADD PAGE 1 SCREENSHOT HERE]
+<img width="348" height="446" alt="image" src="https://github.com/user-attachments/assets/81939560-d0a7-40a9-95cc-95b74d71302f" />
 
 ### Page 2 — Workforce Analysis
 
@@ -185,7 +185,8 @@ Focuses on employee demographics, departments, job roles, and workforce distribu
 
 **Dashboard Screenshot:**
 
-[ADD PAGE 2 SCREENSHOT HERE]
+<img width="389" height="347" alt="image" src="https://github.com/user-attachments/assets/f551f945-dd4d-4905-99c9-9b9da3338a38" />
+
 
 ### Page 3 — Attrition Insights
 
@@ -193,7 +194,8 @@ Analyzes factors associated with employee turnover, including income, experience
 
 **Dashboard Screenshot:**
 
-[ADD PAGE 3 SCREENSHOT HERE]
+<img width="446" height="444" alt="image" src="https://github.com/user-attachments/assets/626d247f-fe33-4601-887b-fb2eec25c1b2" />
+
 
 ## 🌐 9. Streamlit Web Application
 
